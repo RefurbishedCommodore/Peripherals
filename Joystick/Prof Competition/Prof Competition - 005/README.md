@@ -6,7 +6,7 @@
 
 ![Name](https://img.shields.io/badge/Brand-Prof_Competition-white?style=plastic)
 <br>
-![Name](https://img.shields.io/badge/Remark-High_quality_joystick_by_Suzo_International-white?style=plastic)
+![Name](https://img.shields.io/badge/Remark-Quality_joystick_by_Wico-white?style=plastic)
 ![Name](https://img.shields.io/badge/Int.Ref.-005-white?style=plastic)
 
 # Table of contents
