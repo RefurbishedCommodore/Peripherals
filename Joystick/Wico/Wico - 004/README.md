@@ -40,3 +40,11 @@
 </details>
 
 # Starting point
+
+Wico was a U.S. company, probably most known from the pinball- and arcade area as a parts supplier. But they also made a range of quality joysticks for the 8-bit era, and as far as I know they are famous for using a very rugged rubber grommet (holding the shaft in place) and leaf switches.
+
+This joystick seems to be in good mechanical condition. There is a substantial amount of dust and grease on the joystick, but beside that it seems that this joystick was well taken care of. On the shaft I can see some scratches and marks. On the bottom, only one out of four rubber feet are remaining. And the last remaining is completely dried out.
+
+The cable seems to be in good condition, and has the original "Wico" brand on the connector.
+
+Below are some pictures of the joystick before the refurbishment.
