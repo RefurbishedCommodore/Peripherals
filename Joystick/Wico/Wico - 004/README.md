@@ -48,3 +48,27 @@ This joystick seems to be in good mechanical condition. There is a substantial a
 The cable seems to be in good condition, and has the original "Wico" brand on the connector.
 
 Below are some pictures of the joystick before the refurbishment.
+
+<p align="center">
+    <img src="Images/Start_01.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Start_02.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Start_03.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Start_04.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Start_05.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center">
+    <img src="Images/Start_06.jpeg" alt="Description" width="600">
+</p>
