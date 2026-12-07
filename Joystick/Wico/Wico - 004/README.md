@@ -83,16 +83,27 @@ To start the disassembly, the four screws[^1] at the bottom are removed. The scr
     <img src="Images/Dis_01.jpeg" alt="Description" width="500">
 </p>
 
-With the screws out of the way, the bottom cover is removed and the interior is exposed.
+With the screws out of the way, the bottom cover is removed and the interior is exposed. The top part if full of dust and grease, but that is to be expected. But notice the bottom cover! It says "Jan 1983"! How cool is that! This joystick is close to 44 year old!
 
 <p align="center">
     <img src="Images/Dis_02.jpeg" alt="Description" width="500">
 </p>
 
 <p align="center">
-    <img src="Images/Dis_03.jpeg" alt="Description" width="500">
+    <img src="Images/DIs_03.jpeg" alt="Description" width="500">
 </p>
 
+Now all the switches are removed from the top cover. This can probably be done in several ways, but in the gallery below it is shown which order the switches are removed.
+
+<p align="center" float="left">
+    <img src="Images/Dis_04.jpeg" alt="Description" width="400">
+    <img src="Images/Dis_05.jpeg" alt="Description" width="400">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Dis_06.jpeg" alt="Description" width="400">
+    <img src="Images/Dis_07.jpeg" alt="Description" width="400">
+</p>
 
 
 **Footnotes**
