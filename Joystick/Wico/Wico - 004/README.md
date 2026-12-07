@@ -105,9 +105,22 @@ Now all the switches are removed from the top cover. This can probably be done i
     <img src="Images/Dis_07.jpeg" alt="Description" width="400">
 </p>
 
-Next steps is to remove the joystick shaft. First, the white (now grey due the dirt) bottom cup is removed.
+Next step is to remove the joystick shaft. First, the white (now grey due the dirt) bottom cup is removed.
 
 
+<p align="center">
+    <img src="Images/Dis_08.jpeg" alt="Description" width="500">
+</p>
+
+With the cup removed the white plastic rod (and the spring) can be pulled out.
+
+<p align="center">
+    <img src="Images/Dis_09.jpeg" alt="Description" width="500">
+</p>
+
+<p align="center">
+    <img src="Images/Dis_10.jpeg" alt="Description" width="500">
+</p>
 
 
 **Footnotes**
