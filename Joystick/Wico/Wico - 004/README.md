@@ -115,13 +115,30 @@ Next step is to remove the joystick shaft. First, the white (now grey due the di
 With the cup removed the white plastic rod (and the spring) can be pulled out.
 
 <p align="center">
-    <img src="Images/Dis_09.jpeg" alt="Description" width="500">
+    <img src="Images/Dis_09.jpeg" alt="Description" width="300">
 </p>
 
 <p align="center">
-    <img src="Images/Dis_10.jpeg" alt="Description" width="500">
+    <img src="Images/Dis_10.jpeg" alt="Description" width="700">
 </p>
 
+Now the E-clip, and the following parts, are removed. This make it possible to remove the joystick metal shaft.
+
+<p align="center" float="left">
+    <img src="Images/Dis_11.jpeg" alt="Description" width="400">
+    <img src="Images/Dis_13.jpeg" alt="Description" width="400">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Dis_14.jpeg" alt="Description" width="400">
+    <img src="Images/Dis_15.jpeg" alt="Description" width="400">
+</p>
+
+Below is a picture of all the parts making up the joystick metal shaft.
+
+<p align="center">
+    <img src="Images/Dis_16.jpeg" alt="Description" width="700">
+</p>
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
