@@ -105,6 +105,10 @@ Now all the switches are removed from the top cover. This can probably be done i
     <img src="Images/Dis_07.jpeg" alt="Description" width="400">
 </p>
 
+Next steps is to remove the joystick shaft. First, the white (now grey due the dirt) bottom cup is removed.
+
+
+
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
