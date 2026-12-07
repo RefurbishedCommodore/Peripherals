@@ -79,5 +79,9 @@ Below are some pictures of the joystick before the refurbishment.
 
 To start the disassembly, the four screws[^1] at the bottom are removed.
 
+<p align="center">
+    <img src="Images/Dis_01.jpeg" alt="Description" width="600">
+</p>
+
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
