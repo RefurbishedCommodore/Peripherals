@@ -77,11 +77,20 @@ Below are some pictures of the joystick before the refurbishment.
 
 # Disassembly
 
-To start the disassembly, the four screws[^1] at the bottom are removed.
+To start the disassembly, the four screws[^1] at the bottom are removed. The screws are quite corroded (will be taken care of later). One thing I notice is that there is a distinct "cracking" sound when the screws are removed. This is a sign that the joystick has not been opened since manufacturing - but no guarantee.
 
 <p align="center">
     <img src="Images/Dis_01.jpeg" alt="Description" width="500">
 </p>
+
+With the screws out of the way, the bottom cover is removed and the interior is exposed.
+
+<p align="center">
+    <img src="Images/Dis_02.jpeg" alt="Description" width="500">
+</p>
+
+
+
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
