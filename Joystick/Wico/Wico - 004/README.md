@@ -89,6 +89,9 @@ With the screws out of the way, the bottom cover is removed and the interior is 
     <img src="Images/Dis_02.jpeg" alt="Description" width="500">
 </p>
 
+<p align="center">
+    <img src="Images/Dis_03.jpeg" alt="Description" width="500">
+</p>
 
 
 
