@@ -142,5 +142,8 @@ Below is a picture of all the parts making up the joystick metal shaft.
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
+# Casing
+
+
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
