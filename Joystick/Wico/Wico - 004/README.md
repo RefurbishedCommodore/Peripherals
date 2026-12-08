@@ -157,7 +157,7 @@ Now the last block can be removed. This block consist of the base part and a thi
 All the parts, with the exception of the bottom cover, are placed in a box filled with mild soapy water. This will remove most of the dust and grease. The bottom cover is left out to avoid damaging the data code printed on the cover.
 
 <p align="center">
-    <img src="Images/Case_01.jpeg" alt="Description" width="700">
+    <img src="Images/Case_01.jpeg" alt="Description" width="600">
 </p>
 
 
