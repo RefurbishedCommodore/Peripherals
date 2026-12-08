@@ -160,6 +160,11 @@ All the parts, with the exception of the bottom cover, are placed in a box fille
     <img src="Images/Case_01.jpeg" alt="Description" width="600">
 </p>
 
+The parts looks very nice after cleaning. Yes, there are still some signs of use, but not very significant as I see it.
+
+<p align="center">
+    <img src="Images/Case_02.jpeg" alt="Description" width="600">
+</p>
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
