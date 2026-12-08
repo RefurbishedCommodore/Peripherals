@@ -154,6 +154,12 @@ Now the last block can be removed. This block consist of the base part and a thi
 
 # Casing
 
+All the parts, with the exception of the bottom cover, are placed in a box filled with mild soapy water. This will remove most of the dust and grease. The bottom cover is left out to avoid damaging the data code printed on the cover.
+
+<p align="center">
+    <img src="Images/Case_01.jpeg" alt="Description" width="700">
+</p>
+
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
