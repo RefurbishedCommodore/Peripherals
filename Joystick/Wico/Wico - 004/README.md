@@ -140,6 +140,16 @@ Below is a picture of all the parts making up the joystick metal shaft.
     <img src="Images/Dis_16.jpeg" alt="Description" width="700">
 </p>
 
+Now the last block can be removed. This block consist of the base part and a thin plastic ring.
+
+<p align="center">
+    <img src="Images/Dis_17.jpeg" alt="Description" width="700">
+</p>
+
+<p align="center">
+    <img src="Images/Dis_18.jpeg" alt="Description" width="700">
+</p>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Casing
