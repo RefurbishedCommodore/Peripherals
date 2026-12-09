@@ -171,7 +171,7 @@ The parts looks very nice after cleaning. Yes, there are still some signs of use
 All the switches and wires are checked with a multimeter
 
 <p align="center">
-    <img src="Images/Electronics_01.jpeg" alt="Description" width="600">
+    <img src="Images/Electronics_01.jpeg" alt="Description" width="700">
 </p>
 
 It turns out that the **UP** direction does not work. There is no connection between the switch and the DB9 connector. Most likely, there is a breach either inside the DB9 connector - or somewhere along the wire. It is not possible to open the DB9 connector unfortunately, so a new cable would be required.
@@ -190,6 +190,16 @@ It turns out that the **UP** direction does not work. There is no connection bet
 </div>
 
 Some of the leaf switches have some hard grease on the metal. It seems like this grease is only on the top side though. All the six switches are cleaned with isopropanol, and to remove the grease a glass fibre pen is used. Also, the switches are carefully sanded to remove any oxidation - preventing the switches to make good contact.
+
+<p align="center" float="left">
+    <img src="Images/Electronics_02.jpeg" alt="Description" width="400">
+    <img src="Images/Electronics_03.jpeg" alt="Description" width="400">
+</p>
+
+<p align="center">
+    <img src="Images/Electronics_04.jpeg" alt="Description" width="600">
+</p>
+
 
 
 **Footnotes**
