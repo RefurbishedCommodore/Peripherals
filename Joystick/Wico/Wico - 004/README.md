@@ -28,7 +28,7 @@
       <a href="#casing">Casing</a>
     </li>      
     <li>
-      <a href="#checking-the-cable-and-connector">Checking the cable and connector</a>
+      <a href="#switches-and-electronics">Switches and electronics</a>
     </li>      
     <li>
       <a href="#testing">Testing</a>
@@ -165,6 +165,30 @@ The parts looks very nice after cleaning. Yes, there are still some signs of use
 <p align="center">
     <img src="Images/Case_02.jpeg" alt="Description" width="600">
 </p>
+
+# Switches and electronics
+
+All the switches and wires are checked with a multimeter
+
+<p align="center">
+    <img src="Images/Electronics_01.jpeg" alt="Description" width="600">
+</p>
+
+It turns out that the **UP** direction does not work. There is no connection between the switch and the DB9 connector. Most likely, there is a breach either inside the DB9 connector - or somewhere along the wire. It is not possible to open the DB9 connector unfortunately, so a new cable would be required.
+
+<div align="center">
+    
+| Test | Passed/Failed | Comment |
+|:----------:|:----------:|:----------:|
+| UP | FAILED |  |
+| DOWN | PASSED | |
+| RIGHT | PASSED | |
+| LEFT | PASSED | |
+| FIRE (BASE) | PASSED | |
+| FIRE (STICK) | PASSED | |
+
+</div>
+
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
