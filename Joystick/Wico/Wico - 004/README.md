@@ -189,6 +189,8 @@ It turns out that the **UP** direction does not work. There is no connection bet
 
 </div>
 
+Some of the leaf switches have some hard grease on the metal. It seems like this grease is only on the top side though. All the six switches are cleaned with isopropanol, and to remove the grease a glass fibre pen is used. Also, the switches are carefully sanded to remove any oxidation - preventing the switches to make good contact.
+
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
