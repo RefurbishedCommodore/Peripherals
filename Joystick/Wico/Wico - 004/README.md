@@ -214,6 +214,21 @@ A new cable (well, not new - from another joystick) is installed. This cable wor
     <img src="Images/Electronics_05.jpeg" alt="Description" width="600">
 </p>
 
+Same test setup is done. Now all tests are passed.
+
+<div align="center">
+    
+| Test | Passed/Failed | Comment |
+|:----------:|:----------:|:----------:|
+| UP | PASSED |  |
+| DOWN | PASSED | |
+| RIGHT | PASSED | |
+| LEFT | PASSED | |
+| FIRE (BASE) | PASSED | |
+| FIRE (STICK) | PASSED | |
+
+</div>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
