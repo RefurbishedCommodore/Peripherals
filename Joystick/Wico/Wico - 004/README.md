@@ -208,6 +208,14 @@ Some of the leaf switches have some hard grease on the metal. It seems like this
     <img src="Images/Electronics_04.jpeg" alt="Description" width="600">
 </p>
 
+A new cable (well, not new - from another joystick) is installed. This cable work as it should.
+
+<p align="center">
+    <img src="Images/Electronics_05.jpeg" alt="Description" width="600">
+</p>
+
+
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
