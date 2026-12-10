@@ -172,6 +172,8 @@ The parts looks very nice after cleaning. Yes, there are still some signs of use
     <img src="Images/Case_02.jpeg" alt="Description" width="600">
 </p>
 
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
 # Switches and electronics
 
 All the switches and wires are checked with a multimeter
@@ -206,6 +208,7 @@ Some of the leaf switches have some hard grease on the metal. It seems like this
     <img src="Images/Electronics_04.jpeg" alt="Description" width="600">
 </p>
 
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
 **Footnotes**
