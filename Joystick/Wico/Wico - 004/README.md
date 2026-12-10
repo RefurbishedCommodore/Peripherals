@@ -160,6 +160,12 @@ All the parts, with the exception of the bottom cover, are placed in a box fille
     <img src="Images/Case_01.jpeg" alt="Description" width="600">
 </p>
 
+As previously mentioned, the last remaining rubber feet is completely dried up. When touching the rubber it literally just fall apart. So this rubber feet is just removed.
+
+<p align="center">
+    <img src="Images/Case_03.jpeg" alt="Description" width="600">
+</p>
+
 The parts looks very nice after cleaning. Yes, there are still some signs of use, but not very significant as I see it.
 
 <p align="center">
