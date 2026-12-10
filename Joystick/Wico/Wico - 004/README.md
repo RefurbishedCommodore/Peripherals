@@ -231,6 +231,31 @@ Same test setup is done. Now all tests are passed.
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
+# Testing
+
+To verify that the joystick works as it should, I test it using the [Joyride software](https://refurbished-commodore.com/tools). All directions and fire buttons work as expected, and all tests pass.
+
+<!-- IMAGE SIZE: 590 x 450 -->
+
+<p align="center" float="left">
+    <img src="Images/Test_01.png" alt="Description" width="200">
+    <img src="Images/Test_02.png" alt="Description" width="200">   
+    <img src="Images/Test_03.png" alt="Description" width="200">
+    <img src="Images/Test_04.png" alt="Description" width="200">   
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Test_05.png" alt="Description" width="200">
+    <img src="Images/Test_06.png" alt="Description" width="200">   
+    <img src="Images/Test_07.png" alt="Description" width="200">
+    <img src="Images/Test_08.png" alt="Description" width="200">   
+</p>
+
+<p align="center">
+    <img src="Images/Test_09.png" alt="Description" width="200">
+</p>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
