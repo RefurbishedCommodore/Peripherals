@@ -214,8 +214,6 @@ A new cable (well, not new - from another joystick) is installed. This cable wor
     <img src="Images/Electronics_05.jpeg" alt="Description" width="600">
 </p>
 
-
-
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
