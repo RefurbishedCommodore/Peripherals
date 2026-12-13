@@ -175,7 +175,7 @@ The parts looks very nice after cleaning. Yes, there are still some signs of use
 To remove most of the corrosion from the screws, these are soaked in WD40 oil and covered in plastic cling film for a weeks time.
 
 <p align="center">
-    <img src="Images/Case_04.jpeg" alt="Description" width="600">
+    <img src="Images/Case_04.jpeg" alt="Description" width="400">
 </p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
