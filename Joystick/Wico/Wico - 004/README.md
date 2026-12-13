@@ -2,7 +2,7 @@
     <img src="https://github.com/RefurbishedCommodore/RefurbishedCommodore/blob/main/Images/LogoNew.png" alt="Description" width="400">
 </p>
 
-# Prof Competition
+# Wico Commander Control
 
 ![Name](https://img.shields.io/badge/Brand-Wico_Commander_Control-white?style=plastic)
 <br>
@@ -170,6 +170,12 @@ The parts looks very nice after cleaning. Yes, there are still some signs of use
 
 <p align="center">
     <img src="Images/Case_02.jpeg" alt="Description" width="600">
+</p>
+
+To remove most of the corrosion from the screws, these are soaked in WD40 oil and covered in plastic cling film for a weeks time.
+
+<p align="center">
+    <img src="Images/Case_04.jpeg" alt="Description" width="600">
 </p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
