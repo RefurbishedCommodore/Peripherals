@@ -178,6 +178,12 @@ To remove most of the corrosion from the screws, these are soaked in WD40 oil an
     <img src="Images/Case_04.jpeg" alt="Description" width="400">
 </p>
 
+Four new rubber feet, with 14 mm diameter, are installed.
+
+<p align="center">
+    <img src="Images/Case_05.jpeg" alt="Description" width="400">
+</p>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Switches and electronics
