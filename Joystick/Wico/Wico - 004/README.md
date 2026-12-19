@@ -41,11 +41,11 @@
 
 # Starting point
 
-Wico was a U.S. company, probably most known from the pinball- and arcade area as a parts supplier. But they also made a range of quality joysticks for the 8-bit era, and as far as I know they are famous for using a very rugged rubber grommet (holding the shaft in place) and leaf switches.
+Wico was a U.S. company, probably best known as a parts supplier to the pinball and arcade industries. However, they also made a range of quality joysticks for the 8-bit era. As far as I know, they are particularly well known for using a very rugged rubber grommet (which holds the shaft in place) and leaf switches.
 
-This joystick seems to be in good mechanical condition. There is a substantial amount of dust and grease on the joystick, but beside that it seems that this joystick was well taken care of. On the shaft I can see some scratches and marks. On the bottom, only one out of four rubber feet are remaining. And the last remaining is completely dried out.
+This joystick seems to be in good mechanical condition. There is a substantial amount of dust and grease on it, but apart from that, it seems to have been well taken care of. I can see some scratches and marks on the shaft. On the bottom, only one of the four rubber feet remains, and the last remaining foot is completely dried out.
 
-The cable seems to be in good condition, and has the original "Wico" brand on the connector.
+The cable seems to be in good condition and has the original "Wico" branding on the connector.
 
 Below are some pictures of the joystick before the refurbishment.
 
@@ -83,7 +83,7 @@ To start the disassembly, the four screws[^1] at the bottom are removed. The scr
     <img src="Images/Dis_01.jpeg" alt="Description" width="500">
 </p>
 
-With the screws out of the way, the bottom cover is removed and the interior is exposed. The top part if full of dust and grease, but that is to be expected. But notice the bottom cover! It says "Jan 1983"! How cool is that! This joystick is close to 44 year old!
+With the screws out of the way, the bottom cover is removed and the interior is exposed. The top part is full of dust and grease, but that is to be expected. But notice the bottom cover! It says "Jan 1983"! How cool is that! This joystick is close to 44 years old!
 
 <p align="center">
     <img src="Images/Dis_02.jpeg" alt="Description" width="500">
@@ -93,7 +93,7 @@ With the screws out of the way, the bottom cover is removed and the interior is 
     <img src="Images/DIs_03.jpeg" alt="Description" width="500">
 </p>
 
-Now all the switches are removed from the top cover. This can probably be done in several ways, but in the gallery below it is shown which order the switches are removed.
+Now all the switches are removed from the top cover. This can probably be done in several ways, but the gallery below shows the order in which the switches are removed.
 
 <p align="center" float="left">
     <img src="Images/Dis_04.jpeg" alt="Description" width="400">
@@ -105,14 +105,14 @@ Now all the switches are removed from the top cover. This can probably be done i
     <img src="Images/Dis_07.jpeg" alt="Description" width="400">
 </p>
 
-Next step is to remove the joystick shaft. First, the white (now grey due the dirt) bottom cup is removed.
+The next step is to remove the joystick shaft. First, the white (now grey due to dirt) bottom cup is removed.
 
 
 <p align="center">
     <img src="Images/Dis_08.jpeg" alt="Description" width="500">
 </p>
 
-With the cup removed the white plastic rod (and the spring) can be pulled out.
+With the cup removed, the white plastic rod (and the spring) can be pulled out.
 
 <p align="center">
     <img src="Images/Dis_09.jpeg" alt="Description" width="300">
@@ -122,7 +122,7 @@ With the cup removed the white plastic rod (and the spring) can be pulled out.
     <img src="Images/Dis_10.jpeg" alt="Description" width="700">
 </p>
 
-Now the E-clip, and the following parts, are removed. This make it possible to remove the joystick metal shaft.
+Now the E-clip and the following parts are removed. This makes it possible to remove the metal joystick shaft.
 
 <p align="center" float="left">
     <img src="Images/Dis_11.jpeg" alt="Description" width="400">
@@ -134,13 +134,13 @@ Now the E-clip, and the following parts, are removed. This make it possible to r
     <img src="Images/Dis_15.jpeg" alt="Description" width="400">
 </p>
 
-Below is a picture of all the parts making up the joystick metal shaft.
+Below is a picture of all the parts that make up the metal joystick shaft.
 
 <p align="center">
     <img src="Images/Dis_16.jpeg" alt="Description" width="700">
 </p>
 
-Now the last block can be removed. This block consist of the base part and a thin plastic ring.
+Now the last block can be removed. This block consists of the base part and a thin plastic ring.
 
 <p align="center">
     <img src="Images/Dis_17.jpeg" alt="Description" width="500">
@@ -154,31 +154,31 @@ Now the last block can be removed. This block consist of the base part and a thi
 
 # Casing
 
-All the parts, with the exception of the bottom cover, are placed in a box filled with mild soapy water. This will remove most of the dust and grease. The bottom cover is left out to avoid damaging the data code printed on the cover.
+All the parts, with the exception of the bottom cover, are placed in a box filled with mild soapy water. This removes most of the dust and grease. The bottom cover is left out to avoid damaging the date code printed on it.
 
 <p align="center">
     <img src="Images/Case_01.jpeg" alt="Description" width="600">
 </p>
 
-As previously mentioned, the last remaining rubber feet is completely dried up. When touching the rubber it literally just fall apart. So this rubber feet is just removed.
+As previously mentioned, the last remaining rubber foot is completely dried out. When touched, the rubber literally falls apart, so it is removed.
 
 <p align="center">
     <img src="Images/Case_03.jpeg" alt="Description" width="600">
 </p>
 
-The parts looks very nice after cleaning. Yes, there are still some signs of use, but not very significant as I see it.
+The parts look very nice after cleaning. Yes, there are still some signs of use, but they are not very significant, in my opinion.
 
 <p align="center">
     <img src="Images/Case_02.jpeg" alt="Description" width="600">
 </p>
 
-To remove most of the corrosion from the screws, these are soaked in WD40 oil and covered in plastic cling film for a weeks time.
+To remove most of the corrosion from the screws, they are soaked in WD-40 oil and covered with plastic cling film for a week.
 
 <p align="center">
     <img src="Images/Case_04.jpeg" alt="Description" width="400">
 </p>
 
-Four new rubber feet, with 14 mm diameter, are installed.
+Four new rubber feet, each with a diameter of 14 mm, are installed.
 
 <p align="center">
     <img src="Images/Case_05.jpeg" alt="Description" width="600">
@@ -188,13 +188,13 @@ Four new rubber feet, with 14 mm diameter, are installed.
 
 # Switches and electronics
 
-All the switches and wires are checked with a multimeter
+All the switches and wires are checked with a multimeter.
 
 <p align="center">
     <img src="Images/Electronics_01.jpeg" alt="Description" width="700">
 </p>
 
-It turns out that the **UP** direction does not work. There is no connection between the switch and the DB9 connector. Most likely, there is a breach either inside the DB9 connector - or somewhere along the wire. It is not possible to open the DB9 connector unfortunately, so a new cable would be required.
+It turns out that the **UP** direction does not work. There is no connection between the switch and the DB9 connector. Most likely, there is a break either inside the DB9 connector or somewhere along the wire. Unfortunately, it is not possible to open the DB9 connector, so a new cable is required.
 
 <div align="center">
     
@@ -209,7 +209,7 @@ It turns out that the **UP** direction does not work. There is no connection bet
 
 </div>
 
-Some of the leaf switches have some hard grease on the metal. It seems like this grease is only on the top side though. All the six switches are cleaned with isopropanol, and to remove the grease a glass fibre pen is used. Also, the switches are carefully sanded to remove any oxidation - preventing the switches to make good contact.
+Some of the leaf switches have hardened grease on the metal. It seems that this grease is only on the top side, though. All six switches are cleaned with isopropanol, and a glass fibre pen is used to remove the grease. The switches are also carefully sanded to remove any oxidation, which could prevent them from making good contact.
 
 <p align="center" float="left">
     <img src="Images/Electronics_02.jpeg" alt="Description" width="400">
@@ -220,13 +220,13 @@ Some of the leaf switches have some hard grease on the metal. It seems like this
     <img src="Images/Electronics_04.jpeg" alt="Description" width="600">
 </p>
 
-A new cable (well, not new - from another joystick) is installed. This cable work as it should.
+A replacement cable (well, not new—it is from another joystick) is installed. This cable works as it should.
 
 <p align="center">
     <img src="Images/Electronics_05.jpeg" alt="Description" width="600">
 </p>
 
-Same test setup is done. Now all tests are passed.
+The same test setup is used again. Now all tests pass.
 
 <div align="center">
     
@@ -306,4 +306,4 @@ Below is a collection of pictures showing the final result of the refurbishment 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 **Footnotes**
-[^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
+[^1]: Phillips pan-head screw (6.9 mm), sheet-metal screw, fully threaded, thread diameter: 3.3 mm, fastener length: 18.0 mm, pitch: 2.0 mm
