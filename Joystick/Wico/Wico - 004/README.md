@@ -269,5 +269,41 @@ To verify that the joystick works as it should, I test it using the [Joyride sof
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
+# Final result
+
+<div align="center">
+    
+*"A picture is worth a thousand words"*
+
+Below is a collection of pictures showing the final result of the refurbishment of this Prof Competition joystick. I hope you like it! Click to enlarge!
+
+</div>
+
+<p align="center">
+    <img src="Images/Final_01.jpeg" alt="Description" width="800">
+</p>
+
+<p align="center">
+    <img src="Images/Final_02.jpeg" alt="Description" width="500">
+</p>
+
+<p align="center">
+    <img src="Images/Final_03.jpeg" alt="Description" width="500">
+</p>
+
+<p align="center">
+    <img src="Images/Final_04.jpeg" alt="Description" width="500">
+</p>
+
+<p align="center">
+    <img src="Images/Final_05.jpeg" alt="Description" width="500">
+</p>
+
+<p align="center">
+    <img src="Images/Final_06.jpeg" alt="Description" width="500">
+</p>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
 **Footnotes**
 [^1]: Phillips pan head (6.9 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.3 mm, Fastener length: 18.0 mm, Pitch: 2.0 mm
