@@ -275,7 +275,7 @@ To verify that the joystick works as it should, I test it using the [Joyride sof
     
 *"A picture is worth a thousand words"*
 
-Below is a collection of pictures showing the final result of the refurbishment of this Prof Competition joystick. I hope you like it! Click to enlarge!
+Below is a collection of pictures showing the final result of the refurbishment of this Wico Commander joystick. I hope you like it! Click to enlarge!
 
 </div>
 
@@ -296,7 +296,7 @@ Below is a collection of pictures showing the final result of the refurbishment 
 </p>
 
 <p align="center">
-    <img src="Images/Final_05.jpeg" alt="Description" width="500">
+    <img src="Images/FInal_05.jpeg" alt="Description" width="500">
 </p>
 
 <p align="center">
